@@ -1,36 +1,36 @@
 # Java Command-Line Log Analyzer
 
-A lightweight, dependency-free Java tool to parse and analyze web server access logs.
+A lightweight, dependency-free Java tool for parsing and analyzing web server access logs.
 
 ## Features
 
-- Parses log files to extract IP, timestamp, request details, and status code.
+- Parses log files to extract IP addresses, timestamps, request details, and status codes
 - Calculates key metrics:
   - Total number of requests
   - Count of unique IP addresses
   - Top N most requested URLs
-  - A distribution of status codes
-- Gracefully handles malformed log entries.
+  - Status code distribution
+- Gracefully handles malformed log entries
 
-## How to Build
+## Building the Project
 
-This project uses Apache Maven.
+This project uses Apache Maven for build management.
 
-1.  **Clone the repository:**
-    ```bash
-    git clone [https://github.com/Meshach-zm/log-analyzer.git](https://github.com/Meshach-zm/log-analyzer.git)
-    cd log-analyzer
-    ```
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Meshach-zm/log-analyzer.git
+   cd log-analyzer
+   ```
 
-2.  **Build the executable JAR:**
-    ```bash
-    mvn clean package
-    ```
-    This will create an executable JAR file in the `target/` directory named `log-analyzer-1.0.0-jar-with-dependencies.jar`.
+2. **Build the executable JAR:**
+   ```bash
+   mvn clean package
+   ```
+   This creates an executable JAR file at `target/log-analyzer-1.0.0-jar-with-dependencies.jar`.
 
-## How to Run
+## Usage
 
-Run the application from your terminal, providing the path to a log file as an argument.
+Run the application from your terminal with the path to a log file:
 
 ```bash
 java -jar target/log-analyzer-1.0.0-jar-with-dependencies.jar src/main/resources/access.log
@@ -54,9 +54,9 @@ Status Code Distribution:
 -------------------------
 ```
 
-## How to Run Tests
+## Running Tests
 
-To run the included unit tests:
+To run the unit tests:
 
 ```bash
 mvn test
